@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 512 512">
+  <!-- PeerLoom Seeder: the suite's green pear on dark teal, on woven threads
+       (the loom) whose ends are the apps it keeps in sync. Exported to PNG by
+       scripts/icons.sh. -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#14524a"/>
+<stop offset="0.55" stop-color="#0b3631"/>
+<stop offset="1" stop-color="#05201d"/>
+    </radialGradient>
+    <radialGradient id="pear" cx="40%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#d4f07a"/>
+<stop offset="0.45" stop-color="#9fd141"/>
+<stop offset="1" stop-color="#4f8f1c"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#8fd04a"/>
+<stop offset="1" stop-color="#3f7d1a"/>
+</linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#b8f06a" stop-opacity=".28"/>
+<stop offset="1" stop-color="#b8f06a" stop-opacity="0"/>
+</radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+<stop offset="1" stop-color="#e8f6ee" stop-opacity=".30"/>
+</linearGradient>
+    <radialGradient id="seed" cx="45%" cy="35%" r="70%">
+<stop offset="0" stop-color="#6b4a22"/>
+<stop offset="1" stop-color="#2e1d0a"/>
+</radialGradient>
+    <radialGradient id="seedglow" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#f6ffd0" stop-opacity=".9"/>
+<stop offset="1" stop-color="#f6ffd0" stop-opacity="0"/>
+</radialGradient>
+  </defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<g stroke="#b8f06a" stroke-opacity=".45" stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M70 170 C150 152 362 188 442 170"/>
+<path d="M70 256 C150 238 362 274 442 256"/>
+<path d="M70 342 C150 324 362 360 442 342"/>
+<path d="M170 80 C154 200 186 330 170 440"/>
+<path d="M342 80 C326 200 358 330 342 440"/>
+</g>
+<g fill="#d4f07a">
+<circle cx="70" cy="170" r="11"/>
+<circle cx="442" cy="170" r="11"/>
+<circle cx="70" cy="256" r="11"/>
+<circle cx="442" cy="256" r="11"/>
+<circle cx="70" cy="342" r="11"/>
+<circle cx="442" cy="342" r="11"/>
+<circle cx="170" cy="80" r="11"/>
+<circle cx="342" cy="80" r="11"/>
+<circle cx="170" cy="440" r="11"/>
+<circle cx="342" cy="440" r="11"/>
+</g>
+<g transform="translate(0 0) translate(256 280) scale(0.82) translate(-256 -280)">
+  <circle cx="256" cy="296" r="190" fill="url(#glow)"/>
+  <path d="M256 128c-34 0-53 24-59 52-6 27-20 43-38 64-19 21-29 46-29 73 0 67 56 108 126 108s126-41 126-108c0-27-10-52-29-73-18-21-32-37-38-64-6-28-25-52-59-52z" fill="url(#pear)"/>
+  <path d="M256 128c34 0 53 24 59 52 6 27 20 43 38 64 19 21 29 46 29 73 0 67-56 108-126 108z" fill="#2f6a12" opacity=".22"/>
+  <ellipse cx="214" cy="250" rx="20" ry="44" fill="#fff" opacity=".22" transform="rotate(20 214 250)"/>
+  <path d="M256 134c0-26 5-48 19-68" fill="none" stroke="#4a3518" stroke-width="10" stroke-linecap="round"/>
+  <path d="M272 92c14-30 46-44 80-38-12 32-44 48-80 38z" fill="url(#leaf)"/>
+</g>
+</svg>
