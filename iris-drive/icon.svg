@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 1024 1024" role="img" aria-label="Iris Drive">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff3ff2"/>
+      <stop offset="1" stop-color="#ff8f3f"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5dfc"/>
+      <stop offset="1" stop-color="#35d4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="#050507"/>
+  <g transform="translate(61.44 61.44) scale(0.88)">
+    <circle cx="512" cy="512" r="310" fill="none" stroke="url(#ring)" stroke-width="148"/>
+    <circle cx="512" cy="512" r="100" fill="url(#mark)"/>
+    <path d="M178 846 362 662" fill="none" stroke="url(#mark)" stroke-width="148" stroke-linecap="round"/>
+  </g>
+</svg>
