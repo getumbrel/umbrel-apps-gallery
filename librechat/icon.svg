@@ -15,9 +15,8 @@
 <stop offset="1" stop-color="#0015B1"/>
 </linearGradient>
 <linearGradient id="paint2_linear_1663_550" x1="52.4032" y1="236.789" x2="178.999" y2="18.0869" gradientUnits="userSpaceOnUse">
-<stop stop-color="#DC180D"/>
-<stop offset="0.5" stop-color="#F96E20"/>
-<stop offset="1" stop-color="#F4CE41"/>
+<stop stop-color="#21FACF"/>
+<stop offset="1" stop-color="#0970EF"/>
 </linearGradient>
 <clipPath id="clip0_1663_550">
 <rect width="216.61" height="216.61" fill="white" transform="translate(20.1602 20.1599)"/>
