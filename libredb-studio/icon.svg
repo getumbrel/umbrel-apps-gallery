@@ -1,23 +1,21 @@
 <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="256" height="256" fill="#090A0D"/>
-  <defs>
-    <linearGradient id="logo-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#4F46E5"/>
-      <stop offset="100%" stop-color="#9333EA"/>
-    </linearGradient>
-    <linearGradient id="code-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="100%" stop-color="#3B82F6"/>
-    </linearGradient>
-  </defs>
-  <g transform="translate(28 28)">
-    <path d="M100 20L169.282 60V140L100 180L30.718 140V60L100 20Z" fill="url(#logo-gradient)" fill-opacity="0.08" stroke="url(#logo-gradient)" stroke-width="9" stroke-linejoin="round"/>
-    <g opacity="0.75">
-      <rect x="84" y="84" width="32" height="8.5" rx="2.3" fill="url(#logo-gradient)"/>
-      <rect x="84" y="97" width="32" height="8.5" rx="2.3" fill="url(#logo-gradient)"/>
-      <rect x="84" y="110" width="32" height="8.5" rx="2.3" fill="url(#logo-gradient)"/>
-    </g>
-    <path d="M79 75L58 100L79 125" stroke="url(#code-gradient)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M121 75L142 100L121 125" stroke="url(#code-gradient)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
+<rect width="256" height="256" fill="#090A0D"/>
+<g transform="translate(45.5945 38) scale(0.3)">
+<path d="M274.68,600c-19.18,0-38.36-4.92-55.46-14.76l-163.74-94.6C21.26,470.95,0,434.1,0,394.49v-188.97c0-39.62,21.26-76.46,55.5-96.16L219.2,14.77c34.23-19.69,76.74-19.69,110.96,0h.02s163.72,94.6,163.72,94.6c34.21,19.69,55.48,56.53,55.48,96.15v188.97c0,39.62-21.27,76.46-55.5,96.16l-163.7,94.58c-17.12,9.85-36.31,14.77-55.49,14.77ZM274.69,19.89c-15.75,0-31.5,4.04-45.54,12.12L65.44,126.6c-28.09,16.16-45.54,46.4-45.54,78.91v188.97c0,32.52,17.44,62.75,45.52,78.91l163.74,94.6c28.08,16.15,62.98,16.16,91.07,0l163.7-94.58c28.09-16.16,45.54-46.4,45.54-78.91v-188.97c0-32.52-17.44-62.75-45.52-78.91l-163.72-94.6c-14.04-8.08-29.79-12.12-45.54-12.12Z" fill="url(#brand)"/>
+<rect x="159.97" y="229.91" width="229.21" height="31.03" rx="6.85" fill="url(#brand)"/>
+<rect x="159.97" y="284.48" width="229.21" height="31.03" rx="6.85" fill="url(#brand)"/>
+<rect x="159.97" y="339.06" width="229.21" height="31.03" rx="6.85" fill="url(#brand)"/>
+<path d="M136.02,426.06c-3.7,0-7.33-1.79-9.54-5.1l-76.4-114.71c-2.56-3.84-2.56-8.85,0-12.69l76.4-114.71c3.5-5.26,10.61-6.69,15.88-3.18,5.26,3.51,6.69,10.61,3.18,15.88l-72.17,108.36,72.17,108.36c3.51,5.26,2.08,12.37-3.18,15.88-1.95,1.3-4.16,1.92-6.34,1.92Z" fill="url(#accent)"/>
+<path d="M413.14,426.06c-2.18,0-4.39-.62-6.34-1.92-5.26-3.51-6.69-10.61-3.18-15.88l72.17-108.36-72.17-108.36c-3.51-5.26-2.08-12.37,3.18-15.88,5.27-3.5,12.37-2.08,15.88,3.18l76.4,114.71c2.56,3.84,2.56,8.85,0,12.69l-76.4,114.71c-2.21,3.31-5.84,5.1-9.54,5.1Z" fill="url(#accent)"/>
+</g>
+<defs>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+<stop stop-color="#4F46E5"/>
+<stop offset="1" stop-color="#9333EA"/>
+</linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+<stop stop-color="#10B981"/>
+<stop offset="1" stop-color="#3B82F6"/>
+</linearGradient>
+</defs>
 </svg>
